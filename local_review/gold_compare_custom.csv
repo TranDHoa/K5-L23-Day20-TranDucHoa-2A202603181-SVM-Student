@@ -1,0 +1,8 @@
+﻿clip,annotator,n_ann,n_ref,matched,f1,kappa,identical_bytes
+c09,ann1,20,60,0,0.0,{},False
+c09,ann2,80,60,29,0.4142857142857143,"{""lane.color"": null, ""lane.style"": 0.0}",False
+c09,ann3,60,60,60,1.0,"{""lane.color"": null, ""lane.style"": null}",True
+c09,ann4,52,60,4,0.07142857142857142,"{""lane.color"": null, ""lane.style"": null}",False
+c10,ann1,52,59,45,0.8108108108108109,"{""traffic_light.color"": null, ""traffic_sign.group"": 1.0}",False
+c10,ann3,59,59,59,1.0,"{""traffic_light.color"": null, ""traffic_sign.group"": 1.0, ""lane.color"": null, ""lane.style"": null}",True
+c10,ann4,59,59,45,0.7627118644067796,"{""traffic_light.color"": null, ""traffic_sign.group"": 0.0}",False

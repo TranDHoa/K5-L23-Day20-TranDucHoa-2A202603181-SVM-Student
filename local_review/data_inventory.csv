@@ -1,0 +1,11 @@
+﻿clip,frames,resolution,overlap,source_status,licence_status,scene_visual
+c01,20,"{(1280, 720): 20}",no,unverified,not_verified,intersection
+c02,20,"{(1280, 720): 20}",no,missing,not_verified,alley
+c03,20,"{(1280, 720): 20}",no,unverified,not_verified,intersection
+c04,20,"{(1280, 720): 20}",no,unverified,not_verified,highway
+c05,20,"{(1280, 720): 20}",no,unverified,not_verified,urban street
+c06,20,"{(1280, 720): 20}",no,missing,not_verified,alley
+c07,20,"{(1280, 720): 20}",no,missing,not_verified,highway
+c08,20,"{(1280, 720): 20}",no,missing,not_verified,urban avenue
+c09,20,"{(1280, 720): 20}",yes,unverified,not_verified,urban street
+c10,20,"{(1280, 720): 20}",yes,unverified,not_verified,urban avenue

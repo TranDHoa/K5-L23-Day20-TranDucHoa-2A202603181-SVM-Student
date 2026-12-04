@@ -1,0 +1,8 @@
+﻿label_id,clip,frame,track_id,label,qc_code,severity,rule_id,ambiguous_pending,note
+QC-001,c01,0,0,drivable,MISSING_AREA_TYPE,HIGH,R-AREA-01,NO,"Thiếu thuộc tính bắt buộc area_type của lớp drivable."
+QC-002,c01,3,5,traffic_sign,,,R-SIGN-01,YES,"Không phát hiện lỗi cấu hình thuộc tính. Chưa xác minh hình học và nhóm biển báo trên ảnh."
+QC-003,c01,3,15,lane,MISSING_KIND_POSITION,HIGH,R-LANE-01,NO,"Thiếu hai thuộc tính bắt buộc kind và position của lớp lane."
+QC-004,c01,5,20,traffic_light,MISSING_LIGHT_TYPE,HIGH,R-LIGHT-01,NO,"Thiếu thuộc tính bắt buộc type của lớp traffic_light."
+QC-005,c01,6,21,traffic_light,MISSING_LIGHT_TYPE,HIGH,R-LIGHT-01,NO,"Thiếu thuộc tính bắt buộc type của lớp traffic_light."
+QC-006,c01,17,7,traffic_sign,,,R-SIGN-01,YES,"Không phát hiện lỗi cấu hình thuộc tính. Chưa xác minh hình học và nhóm biển báo trên ảnh."
+QC-007,c01,17,13,traffic_light,MISSING_LIGHT_TYPE,HIGH,R-LIGHT-01,NO,"Thiếu thuộc tính bắt buộc type của lớp traffic_light."

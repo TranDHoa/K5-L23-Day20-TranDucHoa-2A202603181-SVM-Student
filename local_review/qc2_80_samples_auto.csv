@@ -1,0 +1,81 @@
+﻿sample_id,clip,frame,track_id,label,source_xml,geometry_auto,schema_gaps,visual_review,rule_id
+QC-001,c01,0,0,drivable,teamA_c01_ann1.xml,OK,area_type,PENDING,R-AREA-01
+QC-002,c01,3,5,traffic_sign,teamA_c01_ann1.xml,OK,,PENDING,R-SIGN-01
+QC-003,c01,3,15,lane,teamA_c01_ann1.xml,OK,kind;position,PENDING,R-LANE-01
+QC-004,c01,5,20,traffic_light,teamA_c01_ann1.xml,OK,type,PENDING,R-LIGHT-01
+QC-005,c01,6,21,traffic_light,teamA_c01_ann1.xml,OK,type,PENDING,R-LIGHT-01
+QC-006,c01,17,7,traffic_sign,teamA_c01_ann1.xml,OK,,PENDING,R-SIGN-01
+QC-007,c01,17,13,traffic_light,teamA_c01_ann1.xml,OK,type,PENDING,R-LIGHT-01
+QC-008,c01,18,3,crosswalk,teamA_c01_ann1.xml,OK,,PENDING,R-MARK-01
+QC-009,c02,1,0,drivable,teamA_c02_ann2.xml,OK,area_type,PENDING,R-AREA-01
+QC-010,c02,3,0,drivable,teamA_c02_ann2.xml,OK,area_type,PENDING,R-AREA-01
+QC-011,c02,5,0,drivable,teamA_c02_ann2.xml,OK,area_type,PENDING,R-AREA-01
+QC-012,c02,7,0,drivable,teamA_c02_ann2.xml,OK,area_type,PENDING,R-AREA-01
+QC-013,c02,10,0,drivable,teamA_c02_ann2.xml,OK,area_type,PENDING,R-AREA-01
+QC-014,c02,12,0,drivable,teamA_c02_ann2.xml,OK,area_type,PENDING,R-AREA-01
+QC-015,c02,14,0,drivable,teamA_c02_ann2.xml,OK,area_type,PENDING,R-AREA-01
+QC-016,c02,19,0,drivable,teamA_c02_ann2.xml,OK,area_type,PENDING,R-AREA-01
+QC-017,c03,0,4,lane,teamA_c03_ann1.xml,OK,kind;position,PENDING,R-LANE-01
+QC-018,c03,2,0,drivable,teamA_c03_ann1.xml,OK,area_type,PENDING,R-AREA-01
+QC-019,c03,3,3,lane,teamA_c03_ann1.xml,OK,kind;position,PENDING,R-LANE-01
+QC-020,c03,3,10,traffic_sign,teamA_c03_ann1.xml,OK,,PENDING,R-SIGN-01
+QC-021,c03,3,19,traffic_light,teamA_c03_ann1.xml,OK,type,PENDING,R-LIGHT-01
+QC-022,c03,4,12,traffic_light,teamA_c03_ann1.xml,OK,type,PENDING,R-LIGHT-01
+QC-023,c03,8,11,traffic_sign,teamA_c03_ann1.xml,OK,group token nonstandard,PENDING,R-SIGN-01
+QC-024,c03,16,2,crosswalk,teamA_c03_ann1.xml,OK,,PENDING,R-MARK-01
+QC-025,c04,0,13,lane,teamA_c04_ann3.xml,OK,kind;position,PENDING,R-LANE-01
+QC-026,c04,1,12,drivable,teamA_c04_ann3.xml,OK,area_type,PENDING,R-AREA-01
+QC-027,c04,7,0,traffic_sign,teamA_c04_ann3.xml,OK,,PENDING,R-SIGN-01
+QC-028,c04,7,14,lane,teamA_c04_ann3.xml,OK,kind;position,PENDING,R-LANE-01
+QC-029,c04,9,11,traffic_sign,teamA_c04_ann3.xml,OK,group token nonstandard,PENDING,R-SIGN-01
+QC-030,c04,14,16,lane,teamA_c04_ann3.xml,OK,kind;position,PENDING,R-LANE-01
+QC-031,c04,18,2,traffic_sign,teamA_c04_ann3.xml,OK,group token nonstandard,PENDING,R-SIGN-01
+QC-032,c04,19,18,lane,teamA_c04_ann3.xml,OK,kind;position,PENDING,R-LANE-01
+QC-033,c05,0,5,traffic_sign,teamA_c05_ann3.xml,OK,group token nonstandard,PENDING,R-SIGN-01
+QC-034,c05,7,3,lane,teamA_c05_ann3.xml,OK,kind;position,PENDING,R-LANE-01
+QC-035,c05,7,4,lane,teamA_c05_ann3.xml,OK,kind;position,PENDING,R-LANE-01
+QC-036,c05,8,0,lane,teamA_c05_ann3.xml,OK,kind;position,PENDING,R-LANE-01
+QC-037,c05,8,2,drivable,teamA_c05_ann3.xml,OK,area_type,PENDING,R-AREA-01
+QC-038,c05,13,6,traffic_sign,teamA_c05_ann3.xml,OK,,PENDING,R-SIGN-01
+QC-039,c05,17,1,lane,teamA_c05_ann3.xml,OK,kind;position,PENDING,R-LANE-01
+QC-040,c05,18,5,traffic_sign,teamA_c05_ann3.xml,OK,group token nonstandard,PENDING,R-SIGN-01
+QC-041,c06,0,0,drivable,teamA_c06_ann2.xml,OK,area_type,PENDING,R-AREA-01
+QC-042,c06,2,0,drivable,teamA_c06_ann2.xml,OK,area_type,PENDING,R-AREA-01
+QC-043,c06,5,0,drivable,teamA_c06_ann2.xml,OK,area_type,PENDING,R-AREA-01
+QC-044,c06,8,0,drivable,teamA_c06_ann2.xml,OK,area_type,PENDING,R-AREA-01
+QC-045,c06,10,0,drivable,teamA_c06_ann2.xml,OK,area_type,PENDING,R-AREA-01
+QC-046,c06,12,0,drivable,teamA_c06_ann2.xml,OK,area_type,PENDING,R-AREA-01
+QC-047,c06,15,0,drivable,teamA_c06_ann2.xml,OK,area_type,PENDING,R-AREA-01
+QC-048,c06,19,0,drivable,teamA_c06_ann2.xml,OK,area_type,PENDING,R-AREA-01
+QC-049,c07,2,3,lane,teamA_c07_ann4.xml,OK,kind;position,PENDING,R-LANE-01
+QC-050,c07,3,0,lane,teamA_c07_ann4.xml,OK,kind;position,PENDING,R-LANE-01
+QC-051,c07,8,6,traffic_sign,teamA_c07_ann4.xml,OK,group token nonstandard,PENDING,R-SIGN-01
+QC-052,c07,9,4,drivable,teamA_c07_ann4.xml,OK,area_type,PENDING,R-AREA-01
+QC-053,c07,10,7,traffic_sign,teamA_c07_ann4.xml,OK,group token nonstandard,PENDING,R-SIGN-01
+QC-054,c07,13,1,lane,teamA_c07_ann4.xml,OK,kind;position,PENDING,R-LANE-01
+QC-055,c07,14,2,lane,teamA_c07_ann4.xml,OK,kind;position,PENDING,R-LANE-01
+QC-056,c07,19,9,traffic_sign,teamA_c07_ann4.xml,OK,,PENDING,R-SIGN-01
+QC-057,c08,0,8,traffic_sign,teamA_c08_ann4.xml,OK,,PENDING,R-SIGN-01
+QC-058,c08,1,14,traffic_sign,teamA_c08_ann4.xml,OK,,PENDING,R-SIGN-01
+QC-059,c08,5,3,drivable,teamA_c08_ann4.xml,OK,area_type,PENDING,R-AREA-01
+QC-060,c08,11,7,traffic_sign,teamA_c08_ann4.xml,OK,,PENDING,R-SIGN-01
+QC-061,c08,14,0,lane,teamA_c08_ann4.xml,OK,kind;position,PENDING,R-LANE-01
+QC-062,c08,15,1,lane,teamA_c08_ann4.xml,OK,kind;position,PENDING,R-LANE-01
+QC-063,c08,16,2,lane,teamA_c08_ann4.xml,OK,kind;position,PENDING,R-LANE-01
+QC-064,c08,16,22,traffic_sign,teamA_c08_ann4.xml,OK,,PENDING,R-SIGN-01
+QC-065,c09,0,0,drivable,c09_gold.xml,OK,area_type,PENDING,R-AREA-01
+QC-066,c09,2,2,lane,c09_gold.xml,OK,kind;position,PENDING,R-LANE-01
+QC-067,c09,5,1,lane,c09_gold.xml,OK,kind;position,PENDING,R-LANE-01
+QC-068,c09,8,1,lane,c09_gold.xml,OK,kind;position,PENDING,R-LANE-01
+QC-069,c09,11,0,drivable,c09_gold.xml,OK,area_type,PENDING,R-AREA-01
+QC-070,c09,14,0,drivable,c09_gold.xml,OK,area_type,PENDING,R-AREA-01
+QC-071,c09,16,2,lane,c09_gold.xml,OK,kind;position,PENDING,R-LANE-01
+QC-072,c09,19,2,lane,c09_gold.xml,OK,kind;position,PENDING,R-LANE-01
+QC-073,c10,0,0,traffic_light,c10_gold.xml,OK,type,PENDING,R-LIGHT-01
+QC-074,c10,2,0,traffic_light,c10_gold.xml,OK,type,PENDING,R-LIGHT-01
+QC-075,c10,4,0,traffic_light,c10_gold.xml,OK,type,PENDING,R-LIGHT-01
+QC-076,c10,6,0,traffic_light,c10_gold.xml,OK,type,PENDING,R-LIGHT-01
+QC-077,c10,8,2,traffic_sign,c10_gold.xml,OK,group token nonstandard,PENDING,R-SIGN-01
+QC-078,c10,12,4,lane,c10_gold.xml,OK,kind;position,PENDING,R-LANE-01
+QC-079,c10,16,4,lane,c10_gold.xml,OK,kind;position,PENDING,R-LANE-01
+QC-080,c10,19,5,lane,c10_gold.xml,OK,kind;position,PENDING,R-LANE-01

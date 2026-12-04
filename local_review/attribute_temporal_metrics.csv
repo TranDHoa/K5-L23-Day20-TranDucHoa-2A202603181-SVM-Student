@@ -1,0 +1,13 @@
+﻿round,metric,value,n
+1,kappa_lane.color,,7
+1,kappa_lane.style,0.0,7
+1,kappa_traffic_light.color,,21
+1,kappa_traffic_sign.group,0.19148936170212771,56
+1,lane_deviation_px,8.849774520421095,7
+1,id_switch_candidates,0.0,164
+2,kappa_lane.color,,40
+2,kappa_lane.style,0.0,40
+2,kappa_traffic_light.color,,21
+2,kappa_traffic_sign.group,0.19148936170212771,56
+2,lane_deviation_px,4.150507931592388,40
+2,id_switch_candidates,0.0,197

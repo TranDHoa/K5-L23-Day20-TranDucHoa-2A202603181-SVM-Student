@@ -1,0 +1,81 @@
+﻿label_id,clip,frame,track_id,label,qc_code,severity,rule_id,ambiguous_pending,note
+QC-001,c01,0,0,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-002,c01,3,5,traffic_sign,,,R-SIGN-01,,CHƯA REVIEW; auto geometry=OK; schema=
+QC-003,c01,3,15,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-004,c01,5,20,traffic_light,,,R-LIGHT-01,,CHƯA REVIEW; auto geometry=OK; schema=type
+QC-005,c01,6,21,traffic_light,,,R-LIGHT-01,,CHƯA REVIEW; auto geometry=OK; schema=type
+QC-006,c01,17,7,traffic_sign,,,R-SIGN-01,,CHƯA REVIEW; auto geometry=OK; schema=
+QC-007,c01,17,13,traffic_light,,,R-LIGHT-01,,CHƯA REVIEW; auto geometry=OK; schema=type
+QC-008,c01,18,3,crosswalk,,,R-MARK-01,,CHƯA REVIEW; auto geometry=OK; schema=
+QC-009,c02,1,0,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-010,c02,3,0,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-011,c02,5,0,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-012,c02,7,0,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-013,c02,10,0,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-014,c02,12,0,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-015,c02,14,0,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-016,c02,19,0,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-017,c03,0,4,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-018,c03,2,0,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-019,c03,3,3,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-020,c03,3,10,traffic_sign,,,R-SIGN-01,,CHƯA REVIEW; auto geometry=OK; schema=
+QC-021,c03,3,19,traffic_light,,,R-LIGHT-01,,CHƯA REVIEW; auto geometry=OK; schema=type
+QC-022,c03,4,12,traffic_light,,,R-LIGHT-01,,CHƯA REVIEW; auto geometry=OK; schema=type
+QC-023,c03,8,11,traffic_sign,,,R-SIGN-01,,CHƯA REVIEW; auto geometry=OK; schema=group token nonstandard
+QC-024,c03,16,2,crosswalk,,,R-MARK-01,,CHƯA REVIEW; auto geometry=OK; schema=
+QC-025,c04,0,13,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-026,c04,1,12,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-027,c04,7,0,traffic_sign,,,R-SIGN-01,,CHƯA REVIEW; auto geometry=OK; schema=
+QC-028,c04,7,14,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-029,c04,9,11,traffic_sign,,,R-SIGN-01,,CHƯA REVIEW; auto geometry=OK; schema=group token nonstandard
+QC-030,c04,14,16,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-031,c04,18,2,traffic_sign,,,R-SIGN-01,,CHƯA REVIEW; auto geometry=OK; schema=group token nonstandard
+QC-032,c04,19,18,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-033,c05,0,5,traffic_sign,,,R-SIGN-01,,CHƯA REVIEW; auto geometry=OK; schema=group token nonstandard
+QC-034,c05,7,3,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-035,c05,7,4,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-036,c05,8,0,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-037,c05,8,2,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-038,c05,13,6,traffic_sign,,,R-SIGN-01,,CHƯA REVIEW; auto geometry=OK; schema=
+QC-039,c05,17,1,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-040,c05,18,5,traffic_sign,,,R-SIGN-01,,CHƯA REVIEW; auto geometry=OK; schema=group token nonstandard
+QC-041,c06,0,0,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-042,c06,2,0,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-043,c06,5,0,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-044,c06,8,0,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-045,c06,10,0,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-046,c06,12,0,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-047,c06,15,0,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-048,c06,19,0,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-049,c07,2,3,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-050,c07,3,0,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-051,c07,8,6,traffic_sign,,,R-SIGN-01,,CHƯA REVIEW; auto geometry=OK; schema=group token nonstandard
+QC-052,c07,9,4,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-053,c07,10,7,traffic_sign,,,R-SIGN-01,,CHƯA REVIEW; auto geometry=OK; schema=group token nonstandard
+QC-054,c07,13,1,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-055,c07,14,2,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-056,c07,19,9,traffic_sign,,,R-SIGN-01,,CHƯA REVIEW; auto geometry=OK; schema=
+QC-057,c08,0,8,traffic_sign,,,R-SIGN-01,,CHƯA REVIEW; auto geometry=OK; schema=
+QC-058,c08,1,14,traffic_sign,,,R-SIGN-01,,CHƯA REVIEW; auto geometry=OK; schema=
+QC-059,c08,5,3,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-060,c08,11,7,traffic_sign,,,R-SIGN-01,,CHƯA REVIEW; auto geometry=OK; schema=
+QC-061,c08,14,0,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-062,c08,15,1,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-063,c08,16,2,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-064,c08,16,22,traffic_sign,,,R-SIGN-01,,CHƯA REVIEW; auto geometry=OK; schema=
+QC-065,c09,0,0,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-066,c09,2,2,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-067,c09,5,1,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-068,c09,8,1,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-069,c09,11,0,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-070,c09,14,0,drivable,,,R-AREA-01,,CHƯA REVIEW; auto geometry=OK; schema=area_type
+QC-071,c09,16,2,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-072,c09,19,2,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-073,c10,0,0,traffic_light,,,R-LIGHT-01,,CHƯA REVIEW; auto geometry=OK; schema=type
+QC-074,c10,2,0,traffic_light,,,R-LIGHT-01,,CHƯA REVIEW; auto geometry=OK; schema=type
+QC-075,c10,4,0,traffic_light,,,R-LIGHT-01,,CHƯA REVIEW; auto geometry=OK; schema=type
+QC-076,c10,6,0,traffic_light,,,R-LIGHT-01,,CHƯA REVIEW; auto geometry=OK; schema=type
+QC-077,c10,8,2,traffic_sign,,,R-SIGN-01,,CHƯA REVIEW; auto geometry=OK; schema=group token nonstandard
+QC-078,c10,12,4,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-079,c10,16,4,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position
+QC-080,c10,19,5,lane,,,R-LANE-01,,CHƯA REVIEW; auto geometry=OK; schema=kind;position

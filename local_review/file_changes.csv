@@ -1,0 +1,9 @@
+﻿clip,ann,identical_xml,included
+9,1,True,True
+9,2,True,True
+9,3,False,True
+9,4,True,True
+10,1,True,True
+10,2,True,False
+10,3,True,True
+10,4,True,True

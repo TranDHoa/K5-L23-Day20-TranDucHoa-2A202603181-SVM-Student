@@ -1,0 +1,7 @@
+﻿ec_id,clip,frame,description,choices,triage,rule_id,cr_id,status
+EC01,c09,0,Số track lane khác biệt toàn clip: 0/4/18/2,Nhiều đoạn rời hoặc một đường nối,B,R-LANE-01,CR-001,"Nghi vấn XML; xác minh ảnh f0 và toàn clip; ảnh mẫu c09 xác nhận cảnh mưa, mặt đường ướt; chưa chốt từng nhãn"
+EC02,c09,0,"Drivable Ann1/Ann3 IoU < 0,5",Hai polygon khác biên,B,R-AREA-01,CR-002,"AI đối chiếu overlay f0 và f9: Ann1 vẽ vùng rộng, khoét theo xe; Ann3 chỉ vùng làn hiện tại; Ann4 vùng rộng hình thang. Cần coach chốt direct/alternative; chưa xác nhận lỗi."
+EC03,c09,0,Ann2 không có track drivable cả clip,Ba người còn lại có 1 track,A,R-AREA-01,,"AI đối chiếu overlay f0/f9: Ann2 không có drivable, ba bản khác có vùng đường; reviewer xác nhận điều kiện gán."
+EC04,c10,0,Ann2 export rỗng toàn clip,Các bản khác có 5/6/5 track,A,R-TRK-01,,Chưa rõ lỗi export hay chưa gán; loại khỏi c10 theo yêu cầu nhóm
+EC05,c10,0,Khác từ vựng group trên các frame 0–9,information/guide; prohibition/prohibitory,B,R-SIGN-01,CR-003,"Xác định frame/track khớp chính xác trước nộp; c10 ban đêm, nhiều đèn, chữ overlay"
+EC06,c09,0,7 lượt nhãn lane khớp bất đồng style toàn clip,solid hoặc dashed,B,R-LANE-01,CR-001,"AI xem overlay f0/f9: Ann2 có 4 đường, Ann3 có 2 đường; cần phân biệt vạch thật và mép đường, kiểu dashed/solid. Chưa chốt lỗi."
